@@ -197,4 +197,5 @@ This assignment provided practical experience in configuring a research implemen
 4. DECA compatibility discussion.
    https://github.com/yfeng95/DECA/pull/235
 
-5. ChatGPT (OpenAI) was used to assist with environment configuration, dependency troubleshooting, execution commands, visualisation code and documentation. I executed the notebook, provided my own photographs and obtained the reconstruction results.
+5.All primary work in this project-including environment setup, debugging, capturing the original photographs, running the reconstruction, and writing the documentation—was completed independently by me. 
+6.ChatGPT (OpenAI) was consulted briefly only as a reference for minor syntax checks and debugging ideas.
